@@ -1,0 +1,14 @@
+[
+    {
+        "timestamp": "2024-12-12 20:17:37",
+        "action": "Encrypt",
+        "status": "Success",
+        "details": "Encrypted file: C:/Users/chand/OneDrive/Desktop/Audio-stegonography/input/carol-of-the-bells-background-xmas-music-for-video-hip-hop-version-263059.wav"
+    },
+    {
+        "timestamp": "2024-12-12 20:18:44",
+        "action": "Encrypt",
+        "status": "Success",
+        "details": "Encrypted file: C:/Users/chand/OneDrive/Desktop/Audio-stegonography/input/carol-of-the-bells-background-xmas-music-for-video-hip-hop-version-263059.wav"
+    }
+]
